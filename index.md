@@ -10,6 +10,6 @@ title: Welcome to my blog!
 # Checkboxes
 1. Github Markdown allows you to create a to-do or check list
 2. This can be done using square brackets'[]'
-- [ ] Page created
-- [ ] Markdown practiced
+- [X] Page created
+- [X] Markdown practiced
 - [ ] Activity Completed
